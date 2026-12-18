@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-12-17T05:59:49.741Z",
-  "lastIngestDate": "2026-12-17",
+  "generatedAt": "2026-12-18T05:30:52.826Z",
+  "lastIngestDate": "2026-12-18",
   "sources": {
     "binance": {
-      "lastSuccess": "2026-12-17T05:59:22.658Z"
+      "lastSuccess": "2026-12-18T05:30:27.851Z"
     },
     "bybit": {
-      "lastSuccess": "2026-12-17T05:59:24.218Z"
+      "lastSuccess": "2026-12-18T05:30:29.383Z"
     },
     "okx": {
-      "lastSuccess": "2026-12-17T05:59:24.765Z"
+      "lastSuccess": "2026-12-18T05:30:29.865Z"
     },
     "deribit": {
-      "lastSuccess": "2026-12-17T05:59:25.293Z"
+      "lastSuccess": "2026-12-18T05:30:30.382Z"
     },
     "hyperliquid": {
-      "lastSuccess": "2026-12-17T05:59:26.332Z"
+      "lastSuccess": "2026-12-18T05:30:31.463Z"
     },
     "kraken": {
-      "lastSuccess": "2026-12-17T05:59:29.325Z"
+      "lastSuccess": "2026-12-18T05:30:34.109Z"
     },
     "cme": {
-      "lastSuccess": "2026-12-17T05:59:29.922Z"
+      "lastSuccess": "2026-12-18T05:30:34.388Z"
     },
     "cde": {
-      "lastSuccess": "2026-12-17T05:59:30.572Z"
+      "lastSuccess": "2026-12-18T05:30:34.689Z"
     },
     "kalshi": {
-      "lastSuccess": "2026-12-17T05:59:31.592Z"
+      "lastSuccess": "2026-12-18T05:30:35.793Z"
     },
     "kraken_us": {
-      "lastSuccess": "2026-12-17T05:59:32.685Z"
+      "lastSuccess": "2026-12-18T05:30:37.277Z"
     },
     "cftc": {
-      "lastSuccess": "2026-12-17T05:59:35.515Z"
+      "lastSuccess": "2026-12-18T05:30:38.477Z"
     },
     "totals": {
-      "lastSuccess": "2026-12-17T05:59:43.224Z"
+      "lastSuccess": "2026-12-18T05:30:45.856Z"
     },
     "listings": {
-      "lastSuccess": "2026-12-17T05:59:49.641Z"
+      "lastSuccess": "2026-12-18T05:30:52.741Z"
     }
   }
 }
